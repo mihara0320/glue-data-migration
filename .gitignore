@@ -24,6 +24,4 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Optional: Ignore raw CSV output if not needed in repo
-rawCSV/*.csv
 
